@@ -1,0 +1,194 @@
+{
+ "86316": {
+  "temp": [
+   17.7,
+   0
+  ],
+  "humidity": [
+   82,
+   0
+  ],
+  "sun10m": [
+   10,
+   0
+  ],
+  "sun1h": [
+   1.0,
+   0
+  ],
+  "precipitation10m": [
+   0.0,
+   0
+  ],
+  "precipitation1h": [
+   0.0,
+   0
+  ],
+  "precipitation3h": [
+   0.0,
+   0
+  ],
+  "precipitation24h": [
+   1.5,
+   0
+  ],
+  "windDirection": [
+   6,
+   0
+  ],
+  "wind": [
+   2.5,
+   0
+  ]
+ },
+ "86491": {
+  "pressure": [
+   1022.1,
+   0
+  ],
+  "normalPressure": [
+   1023.9,
+   0
+  ],
+  "temp": [
+   18.8,
+   0
+  ],
+  "humidity": [
+   75,
+   0
+  ],
+  "visibility": [
+   16630.0,
+   0
+  ],
+  "sun10m": [
+   10,
+   0
+  ],
+  "sun1h": [
+   1.0,
+   0
+  ],
+  "precipitation10m": [
+   0.0,
+   0
+  ],
+  "precipitation1h": [
+   0.0,
+   0
+  ],
+  "precipitation3h": [
+   0.0,
+   0
+  ],
+  "precipitation24h": [
+   0.5,
+   0
+  ],
+  "windDirection": [
+   5,
+   0
+  ],
+  "wind": [
+   2.0,
+   0
+  ]
+ },
+ "86271": {
+  "temp": [
+   15.9,
+   0
+  ],
+  "humidity": [
+   89,
+   0
+  ],
+  "sun10m": [
+   10,
+   0
+  ],
+  "sun1h": [
+   1.0,
+   0
+  ],
+  "precipitation10m": [
+   0.0,
+   0
+  ],
+  "precipitation1h": [
+   0.0,
+   0
+  ],
+  "precipitation3h": [
+   0.0,
+   0
+  ],
+  "precipitation24h": [
+   1.5,
+   0
+  ],
+  "windDirection": [
+   2,
+   0
+  ],
+  "wind": [
+   1.2,
+   0
+  ]
+ },
+ "86141": {
+  "pressure": [
+   1019.5,
+   0
+  ],
+  "normalPressure": [
+   1024.2,
+   0
+  ],
+  "temp": [
+   14.8,
+   0
+  ],
+  "humidity": [
+   92,
+   0
+  ],
+  "visibility": [
+   8860.0,
+   0
+  ],
+  "sun10m": [
+   4,
+   0
+  ],
+  "sun1h": [
+   0.4,
+   0
+  ],
+  "precipitation10m": [
+   0.0,
+   0
+  ],
+  "precipitation1h": [
+   0.0,
+   0
+  ],
+  "precipitation3h": [
+   0.0,
+   0
+  ],
+  "precipitation24h": [
+   7.0,
+   0
+  ],
+  "windDirection": [
+   5,
+   0
+  ],
+  "wind": [
+   1.0,
+   0
+  ]
+ }
+}

@@ -1,0 +1,247 @@
+[
+ {
+  "controlDatetime": "2026-09-28T12:24:48Z",
+  "reportDatetime": "2026-09-28T21:24:00+09:00",
+  "infoType": "発表",
+  "publishingOffice": "熊本地方気象台",
+  "headlineText": "注意報を解除します。",
+  "notice": "令和８年熊本地震による河川の堤防沈下や護岸ひび割れ等の状況を考慮し、熊本地方の一部市町について、大雨に関する警報等の発表基準（流域雨量指数基準）を通常より引き下げた暫定基準で運用しています。",
+  "warning": {
+   "class10Items": [
+    {
+     "areaCode": "430030",
+     "kinds": [
+      {
+       "status": "発表警報・注意報はなし"
+      }
+     ]
+    }
+   ],
+   "class20Items": [
+    {
+     "areaCode": "4321200",
+     "kinds": [
+      {
+       "status": "発表警報・注意報はなし"
+      }
+     ]
+    },
+    {
+     "areaCode": "4321500",
+     "kinds": [
+      {
+       "status": "発表警報・注意報はなし"
+      }
+     ]
+    },
+    {
+     "areaCode": "4353100",
+     "kinds": [
+      {
+       "status": "発表警報・注意報はなし"
+      }
+     ]
+    }
+   ]
+  },
+  "dataTypeCode": "VPWW55"
+ },
+ {
+  "controlDatetime": "2026-11-24T04:02:06Z",
+  "reportDatetime": "2026-11-24T13:02:00+09:00",
+  "infoType": "発表",
+  "publishingOffice": "熊本地方気象台",
+  "headlineText": "注意報を解除します。",
+  "notice": "令和８年熊本地震で揺れが大きかった熊本地方、天草・芦北地方の一部市町村と令和７年１１月の地震で揺れの大きかった産山村では、土砂災害に関する警報等の発表基準を通常より引き下げた暫定基準で運用しています。",
+  "warning": {
+   "class10Items": [
+    {
+     "areaCode": "430030",
+     "kinds": [
+      {
+       "code": "29",
+       "status": "解除"
+      }
+     ]
+    }
+   ],
+   "class20Items": [
+    {
+     "areaCode": "4321200",
+     "kinds": [
+      {
+       "code": "29",
+       "status": "解除"
+      }
+     ]
+    },
+    {
+     "areaCode": "4321500",
+     "kinds": [
+      {
+       "code": "29",
+       "status": "解除"
+      }
+     ]
+    },
+    {
+     "areaCode": "4353100",
+     "kinds": [
+      {
+       "status": "発表警報・注意報はなし"
+      }
+     ]
+    }
+   ]
+  },
+  "dataTypeCode": "VPWW56"
+ },
+ {
+  "controlDatetime": "2026-12-03T10:54:27Z",
+  "reportDatetime": "2026-12-03T19:54:00+09:00",
+  "infoType": "発表",
+  "publishingOffice": "熊本地方気象台",
+  "headlineText": "注意報を解除します。",
+  "warning": {
+   "class10Items": [
+    {
+     "areaCode": "430030",
+     "kinds": [
+      {
+       "code": "15",
+       "status": "解除"
+      }
+     ]
+    }
+   ],
+   "class20Items": [
+    {
+     "areaCode": "4321200",
+     "kinds": [
+      {
+       "status": "発表警報・注意報はなし"
+      }
+     ]
+    },
+    {
+     "areaCode": "4321500",
+     "kinds": [
+      {
+       "code": "15",
+       "status": "解除"
+      }
+     ]
+    },
+    {
+     "areaCode": "4353100",
+     "kinds": [
+      {
+       "code": "15",
+       "status": "解除"
+      }
+     ]
+    }
+   ]
+  },
+  "dataTypeCode": "VPWW58"
+ },
+ {
+  "controlDatetime": "2026-11-29T05:55:29Z",
+  "reportDatetime": "2026-11-29T14:55:00+09:00",
+  "infoType": "発表",
+  "publishingOffice": "熊本地方気象台",
+  "headlineText": "注意報を解除します。",
+  "warning": {
+   "class10Items": [
+    {
+     "areaCode": "430030",
+     "kinds": [
+      {
+       "code": "16",
+       "status": "解除"
+      }
+     ]
+    }
+   ],
+   "class20Items": [
+    {
+     "areaCode": "4321200",
+     "kinds": [
+      {
+       "status": "発表警報・注意報はなし"
+      }
+     ]
+    },
+    {
+     "areaCode": "4321500",
+     "kinds": [
+      {
+       "code": "16",
+       "status": "解除"
+      }
+     ]
+    },
+    {
+     "areaCode": "4353100",
+     "kinds": [
+      {
+       "code": "16",
+       "status": "解除"
+      }
+     ]
+    }
+   ]
+  },
+  "dataTypeCode": "VPWW59"
+ },
+ {
+  "controlDatetime": "2026-12-04T01:22:11Z",
+  "reportDatetime": "2026-12-04T10:22:00+09:00",
+  "infoType": "発表",
+  "publishingOffice": "熊本地方気象台",
+  "headlineText": "熊本地方では、濃霧による視程障害に注意してください。",
+  "warning": {
+   "class10Items": [
+    {
+     "areaCode": "430030",
+     "kinds": [
+      {
+       "code": "20",
+       "status": "解除"
+      }
+     ]
+    }
+   ],
+   "class20Items": [
+    {
+     "areaCode": "4321200",
+     "kinds": [
+      {
+       "code": "20",
+       "status": "解除"
+      }
+     ]
+    },
+    {
+     "areaCode": "4321500",
+     "kinds": [
+      {
+       "code": "20",
+       "status": "解除"
+      }
+     ]
+    },
+    {
+     "areaCode": "4353100",
+     "kinds": [
+      {
+       "code": "20",
+       "status": "解除"
+      }
+     ]
+    }
+   ]
+  },
+  "dataTypeCode": "VPWW61"
+ }
+]
