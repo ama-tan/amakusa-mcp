@@ -1,17 +1,23 @@
 [project]
 name = "amakusa-mcp"
 version = "0.1.0"
-description = "天草地域の公開データ（気象庁の予報・観測・警報）をAIから呼び出せるMCPサーバー"
+description = "天草地域の公開データをAIから呼び出せるMCPサーバー（取得はプラグイン方式）"
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
 dependencies = [
     "httpx>=0.27",
     "mcp>=2,<3",
+    "python-dotenv>=1.2.4",
 ]
 
 [project.scripts]
 amakusa-mcp = "amakusa_mcp.server:main"
+amakusa-fetch = "amakusa_mcp.fetch:main"
+
+[project.entry-points."amakusa_mcp.plugins"]
+jma = "amakusa_mcp.plugins.jma:create"
+kaikyo = "amakusa_mcp.plugins.kaikyo:create"
 
 [dependency-groups]
 dev = [
@@ -27,3 +33,4 @@ packages = ["src/amakusa_mcp"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["."]

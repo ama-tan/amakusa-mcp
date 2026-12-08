@@ -1,7 +1,7 @@
 """整形関数と取得クライアントのテスト。
 
-fixtures は 2026-12-04 に気象庁ホームページから取得した実データを、
-天草地域の分だけに絞ったもの。ネットワークには接続しない。
+データは stubs/data/jma にある。2026-12-04 に気象庁ホームページから取得した
+実データを、天草地域の分だけに絞ったもの。ネットワークには接続しない。
 """
 
 from __future__ import annotations
@@ -24,7 +24,8 @@ from amakusa_mcp.jma import (
     resolve_station,
 )
 
-FIXTURES = Path(__file__).parent / "fixtures"
+FIXTURES = Path(__file__).parent.parent / "stubs" / "data" / "jma"
+BASE_URL = "http://stub.invalid/jma"
 
 
 def load(name: str):
@@ -197,7 +198,7 @@ def test_client_fetches_latest_observation_and_caches():
         return httpx.Response(404)
 
     async def run():
-        client = JmaClient(transport=httpx.MockTransport(handler))
+        client = JmaClient(BASE_URL, transport=httpx.MockTransport(handler))
         try:
             first = await client.latest_observation()
             second = await client.latest_observation()
@@ -215,7 +216,8 @@ def test_client_fetches_latest_observation_and_caches():
 def test_client_wraps_http_error():
     async def run():
         client = JmaClient(
-            transport=httpx.MockTransport(lambda request: httpx.Response(503))
+            BASE_URL,
+            transport=httpx.MockTransport(lambda request: httpx.Response(503)),
         )
         try:
             await client.forecast()

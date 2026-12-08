@@ -14,6 +14,7 @@ from typing import Any
 import httpx
 
 from . import __version__
+from .plugins import FetchError
 from .areas import (
     FORECAST_AREA_CODE,
     FORECAST_TEMP_STATION,
@@ -25,8 +26,7 @@ from .areas import (
     Station,
 )
 
-BASE_URL = "https://www.jma.go.jp/bosai"
-SOURCE = "気象庁ホームページ (https://www.jma.go.jp/)"
+SOURCE = "気象庁ホームページ"
 
 # 気象庁のサーバーに負荷をかけないよう、同じデータは一定時間使い回す。
 DEFAULT_TTL_SECONDS = 300.0
@@ -35,21 +35,25 @@ DEFAULT_TTL_SECONDS = 300.0
 _AQC_NORMAL = 0
 
 
-class JmaError(RuntimeError):
+class JmaError(FetchError):
     """気象庁のデータを取得または解釈できなかった。"""
 
 
 class JmaClient:
-    """気象庁の公開JSONを取得する。結果は短時間キャッシュする。"""
+    """気象庁の公開JSONを取得する。結果は短時間キャッシュする。
+
+    base_url は取得先の起点（設定 AMAKUSA_JMA_BASE_URL）。コードには書かない。
+    """
 
     def __init__(
         self,
+        base_url: str,
         *,
         transport: httpx.AsyncBaseTransport | None = None,
         ttl_seconds: float = DEFAULT_TTL_SECONDS,
     ) -> None:
         self._http = httpx.AsyncClient(
-            base_url=BASE_URL,
+            base_url=base_url,
             transport=transport,
             timeout=15.0,
             headers={"User-Agent": f"amakusa-mcp/{__version__}"},
