@@ -5,3 +5,7 @@ __pycache__/
 dist/
 *.egg-info/
 .env
+tmp/
+.env.*
+!.env.example
+node_modules/
